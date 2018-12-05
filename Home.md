@@ -2,6 +2,6 @@
 
 ### [UI Concept Art and Ideas](https://github.com/kraxarn/CubeQuest/wiki/UI-Concepts)
 
-### [Pokemon Go UI](https://github.com/kraxarn/CubeQuest/wiki/UI-Concepts)
+### [Pokemon Go UI](https://github.com/kraxarn/CubeQuest/wiki/Pokemon-Go)
 
 ### [Pokemon Let's Go UI](https://github.com/kraxarn/CubeQuest/wiki/Pokemon-Lets-Go)

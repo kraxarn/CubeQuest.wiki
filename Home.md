@@ -4,4 +4,4 @@
 
 ### [Pokemon Go UI](https://github.com/kraxarn/CubeQuest/wiki/Pokemon-Go)
 
-### [Pokemon Let's Go UI](https://github.com/kraxarn/CubeQuest/wiki/Pokemon-Lets-Go)
+### [Pokemon Let's Go UI](https://github.com/kraxarn/CubeQuest/wiki/Pokemon-Let's-Go)
